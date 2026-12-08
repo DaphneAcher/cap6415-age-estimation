@@ -1,0 +1,21 @@
+experiment,resolution_px,validation_rmse,evidence
+Mean age baseline,—,29.0920,Notebook [15]
+Frozen ResNet18,224,12.5587,Saved rerun [28]
+Fine-tuned ResNet18,224,7.9666,Saved rerun [35]
+Fine-tuned ResNet18 + flip TTA,224,7.9628,Saved rerun [36]
+SE-ResNeXt50 age estimator,224,14.7684,[55]
+SE-ResNeXt50 + linear calibration,224,14.2702,[57]
+DINOv2 Base + Ridge,224,6.8821,[60]
+DINOv2 Base + SVR,224,6.4050,[61]
+DINOv2 Base + KRR,224,6.3917,[61]
+DINOv2 Base + KRR,448,6.1858,[62]
+DINOv2 Base + SVR,448,6.0778,[62]
+Base multi-resolution features + SVR,224/448,6.1973,[63]
+Base multi-resolution features + KRR,224/448,6.2227,[63]
+Base four-model prediction ensemble,224/448,6.1372,[63]
+DINOv2 Large + KRR,448,5.7026,[64]
+DINOv2 Large + SVR,448,5.4120,[64]
+DINOv2 Large + SVR (submitted method),630,5.3029,[66]
+Large prediction ensemble,448/630,5.3408,[66]
+Large CLS + pooled patches + SVR,630,5.6556,"Separate experiment output, not in saved notebook"
+90% Large 630 SVR + 10% ResNet18,630/224,5.2756,[71]; not submitted
