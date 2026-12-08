@@ -1,0 +1,9 @@
+torch
+torchvision
+numpy
+pandas
+Pillow
+scikit-learn
+joblib
+matplotlib
+# Optional historical experiment: pretrainedmodels, huggingface-hub, opencv-python
